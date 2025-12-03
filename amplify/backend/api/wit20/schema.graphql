@@ -1,0 +1,39 @@
+# This "input" configures a global authorization rule to enable public access to
+# all models in this schema. Learn more about authorization rules here: https://docs.amplify.aws/cli/graphql/authorization-rules
+input AMPLIFY { globalAuthRule: AuthRule = { allow: public } } # FOR TESTING ONLY!
+
+type CabinetProduct @model
+{
+  # keys
+  id:             ID!
+  wSKU:           String! @index(name: "bywSku",              queryField: "listCabinetProductBywSku")
+  vSKU:           String! @index(name: "byvSku",              queryField: "listCabinetProductByvSku")
+  brand:          String! @index(name: "byBrandAndDoorStyle", queryField: "listCabinetProductByBrandAndDoorStyle", sortKeyFields: ["doorStyle"])
+  doorStyle:      String!
+  # cost
+  discount:       Float
+  costFactor:     Float
+  assemblyFee:    Float
+  assemblyCost:   Float
+  # price
+  retailPrice:    Float
+  discountPrice:  Float
+  discountFactor: Float
+  # cabinet profile
+  name:           String
+  height:         Float
+  width:          Float
+  weight:         Float
+  doors:          String
+  drawers:        String
+  shelves:        String
+  species:        String
+  shippingClass:   String
+  # visualization:
+  imagePath:      String
+  # taxonomy
+  categories:     String # comma delimited string
+  tags:           String # comma delimited string
+  # UI
+  publish:        Boolean
+}

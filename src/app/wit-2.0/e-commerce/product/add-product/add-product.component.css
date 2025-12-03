@@ -1,0 +1,77 @@
+/* add-product-demo.component.scss */
+/* High-level: Responsive container with form and list sections; uses CSS Grid for layout, no heavy SCSS features */
+.demo-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+}
+.demo-container .form-section,
+.demo-container .list-section {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.demo-container form {
+  display: grid;
+  gap: 1rem;
+}
+.demo-container form label {
+  font-weight: bold;
+}
+.demo-container form input, .demo-container form select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.demo-container .product-list {
+  list-style: none;
+  padding: 0;
+}
+.demo-container .product-list .product-item {
+  padding: 0.5rem;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.demo-container .product-details {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 4px;
+}
+.demo-container .btn-primary,
+.demo-container .btn-secondary,
+.demo-container .btn-small {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.demo-container .btn-primary {
+  background: #007bff;
+  color: white;
+}
+.demo-container .btn-secondary {
+  background: #6c757d;
+  color: white;
+}
+.demo-container .error {
+  color: red;
+  background: #ffe6e6;
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+@media (max-width: 600px) {
+  .demo-container {
+    padding: 0.5rem;
+  }
+  .demo-container .product-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/*# sourceMappingURL=add-product.component.css.map */
