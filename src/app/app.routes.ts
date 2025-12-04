@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 import {authGuard} from "@app/app-auth/auth.guard";
+import {AdminGuard} from "@app/app-auth/admin.guard";
 
 export const routes: Routes = [
   //-- Authentication  ---//
@@ -17,6 +18,11 @@ export const routes: Routes = [
       .then(component => component.SecureLandingPageComponent),
     title: 'Secure Homepage',
     canActivate: [authGuard]
+  },
+  {
+    path: 'admin/invite',
+    loadComponent: () => import('@wit/waverly-workflow/admin-invite/admin-invite.component').then(m => m.AdminInviteComponent),
+    canActivate: [AdminGuard]
   },
 
 

@@ -1,0 +1,90 @@
+/* Full-page center layout */
+.invite-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px); // adjust if you have header
+background: #f3f4f6;
+  padding: 20px;
+}
+
+/* Card container */
+.invite-card {
+  background: #ffffff;
+  padding: 32px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* Heading */
+.invite-card h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* Form styles */
+.invite-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.invite-form label {
+  text-align: left;
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+.invite-form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.invite-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Button */
+.invite-form button {
+  padding: 12px;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.invite-form button:hover {
+  background: #1e4fcc;
+}
+
+.invite-form button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Success & Error messages */
+.success-message {
+  margin-top: 20px;
+  color: #059669;
+  font-weight: 500;
+}
+
+.error-message {
+  margin-top: 20px;
+  color: #dc2626;
+  font-weight: 500;
+}
